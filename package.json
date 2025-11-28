@@ -1,0 +1,24 @@
+{
+  "name": "heartbeat-monitoring-system",
+  "version": "1.0.0",
+  "description": "A simple heartbeat monitoring system that tracks service heartbeats and triggers alerts when consecutive heartbeats are missed",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "heartbeat",
+    "monitoring",
+    "alert",
+    "system"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.7.1"
+  }
+}
